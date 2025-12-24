@@ -25,7 +25,6 @@ public class PgVectorVectorStoreConfig {
 
   @Bean
   public VectorStore vectorStore(JdbcTemplate jdbcTemplate, EmbeddingModel embeddingModel) {
-    int dimensions = embeddingModel.dimensions();
     System.out.println("embeddingModel:"+embeddingModel);
     return PgVectorStore.builder(jdbcTemplate, embeddingModel)
       .dimensions(1536)                    // Optional: defaults to model dimensions or 1536

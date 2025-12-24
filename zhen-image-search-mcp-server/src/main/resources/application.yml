@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: zhen-image-search-mcp-server
+  ai:
+    mcp:
+      server:
+        name: zhen-image-search-mcp-server
+        version: 0.0.1
+        type: SYNC
+        # sse
+        stdio: false
+server:
+  port: 8127
