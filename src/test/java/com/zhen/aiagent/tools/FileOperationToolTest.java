@@ -1,6 +1,9 @@
 package com.zhen.aiagent.tools;
 
+import cn.hutool.json.JSONObject;
+import cn.hutool.json.JSONUtil;
 import org.junit.jupiter.api.Test;
+import org.springframework.ai.chat.model.ChatResponse;
 
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -18,4 +21,11 @@ class FileOperationToolTest {
     assertEquals("Hello, World!", result);
   }
 
+
+  @Test
+  public void test2() {
+    FileOperationTool tool = new FileOperationTool();
+    String jsonObject = JSONUtil.toJsonStr(tool);
+    System.out.println(jsonObject);
+  }
 }
